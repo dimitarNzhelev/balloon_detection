@@ -1,0 +1,5 @@
+path: /Users/dimitarzhelev/Documents/School/Hackhathon/pi5/balloons_dataset
+train: train/images
+val: val/images
+nc: 1
+names: ['balloon']
